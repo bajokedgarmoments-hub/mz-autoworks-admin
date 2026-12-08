@@ -1,6 +1,6 @@
 import { Head } from '@inertiajs/react';
 import { useState } from 'react';
-import AdminLayout, { BackButton } from '../Components/AdminLayout';
+import AdminLayout from '../Components/AdminLayout';
 import { CustomerRow } from '../data';
 
 export default function Customers({ items }: { items: CustomerRow[] }) {
@@ -11,7 +11,6 @@ export default function Customers({ items }: { items: CustomerRow[] }) {
     return (
         <AdminLayout>
             <Head title="Customers" />
-            <div style={{ marginBottom: 16 }}><BackButton /></div>
 
             <div className="page-head">
                 <div>

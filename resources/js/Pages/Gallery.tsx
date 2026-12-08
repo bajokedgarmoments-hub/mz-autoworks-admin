@@ -1,6 +1,6 @@
 import { Head, router } from '@inertiajs/react';
 import { FormEvent, useState } from 'react';
-import AdminLayout, { BackButton } from '../Components/AdminLayout';
+import AdminLayout from '../Components/AdminLayout';
 import ConfirmModal from '../Components/ConfirmModal';
 import Thumb from '../Components/Thumb';
 import { useAdmin } from '../auth';
@@ -84,7 +84,6 @@ export default function Gallery({ items }: { items: Photo[] }) {
     return (
         <AdminLayout>
             <Head title="Gallery" />
-            <div style={{ marginBottom: 16 }}><BackButton /></div>
 
             <div className="page-head">
                 <div>

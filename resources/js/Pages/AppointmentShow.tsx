@@ -1,6 +1,6 @@
 import { Head, Link, router } from '@inertiajs/react';
 import { useState } from 'react';
-import AdminLayout, { BackButton } from '../Components/AdminLayout';
+import AdminLayout from '../Components/AdminLayout';
 import ConfirmModal from '../Components/ConfirmModal';
 import StatusBadge from '../Components/StatusBadge';
 import { useAdmin } from '../auth';
@@ -45,7 +45,6 @@ export default function AppointmentShow({ appointment: a }: { appointment: Appoi
     return (
         <AdminLayout>
             <Head title="Booking Details" />
-            <div style={{ marginBottom: 12 }}><BackButton /></div>
 
             {!a ? (
                 <div className="card pad">

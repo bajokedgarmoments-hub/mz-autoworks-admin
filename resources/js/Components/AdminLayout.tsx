@@ -1,6 +1,5 @@
 import { Link, router, usePage } from '@inertiajs/react';
 import {
-    ArrowLeft,
     CalendarCheck,
     History as HistoryIcon,
     Images,
@@ -26,15 +25,6 @@ const nav = [
     { href: '/gallery', label: 'Gallery', icon: Images },
     { href: '/settings', label: 'Settings', icon: Settings },
 ];
-
-export function BackButton() {
-    const goBack = () => (window.history.length > 1 ? window.history.back() : router.visit('/dashboard'));
-    return (
-        <button className="btn btn-outline btn-sm" onClick={goBack}>
-            <ArrowLeft size={16} /> Back
-        </button>
-    );
-}
 
 export default function AdminLayout({ children }: { children: ReactNode }) {
     const { url, props } = usePage();

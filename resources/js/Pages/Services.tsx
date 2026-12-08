@@ -1,6 +1,6 @@
 import { Head, router } from '@inertiajs/react';
 import { FormEvent, useRef, useState } from 'react';
-import AdminLayout, { BackButton } from '../Components/AdminLayout';
+import AdminLayout from '../Components/AdminLayout';
 import ConfirmModal from '../Components/ConfirmModal';
 import Thumb from '../Components/Thumb';
 import { useAdmin } from '../auth';
@@ -87,7 +87,6 @@ export default function Services({ items }: { items: Service[] }) {
     return (
         <AdminLayout>
             <Head title="Services" />
-            <div style={{ marginBottom: 16 }}><BackButton /></div>
             <div className="page-head">
                 <div>
                     <h1>Services</h1>

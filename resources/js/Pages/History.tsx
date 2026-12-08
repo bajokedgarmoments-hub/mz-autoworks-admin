@@ -1,7 +1,7 @@
 import { Head, Link } from '@inertiajs/react';
 import { Download } from 'lucide-react';
 import { useState } from 'react';
-import AdminLayout, { BackButton } from '../Components/AdminLayout';
+import AdminLayout from '../Components/AdminLayout';
 import StatusBadge from '../Components/StatusBadge';
 import { Appointment } from '../data';
 
@@ -41,7 +41,6 @@ export default function History({ items }: { items: Appointment[] }) {
     return (
         <AdminLayout>
             <Head title="History" />
-            <div style={{ marginBottom: 16 }}><BackButton /></div>
 
             <div className="page-head">
                 <div>

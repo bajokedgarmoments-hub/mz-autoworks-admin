@@ -1,7 +1,7 @@
 import { Head, router } from '@inertiajs/react';
 import { Bell, Building2, ChevronRight, HelpCircle, KeyRound, LogOut, Moon, ShieldCheck, Sun, UserPlus } from 'lucide-react';
 import { ReactNode, useState } from 'react';
-import AdminLayout, { BackButton } from '../Components/AdminLayout';
+import AdminLayout from '../Components/AdminLayout';
 import ConfirmModal from '../Components/ConfirmModal';
 import { getNotify, getTheme, setNotify, setTheme, useAdmin } from '../auth';
 
@@ -159,8 +159,6 @@ export default function SettingsPage({ business, admins }: Props) {
         <AdminLayout>
             <Head title="Settings" />
             <div className="settings">
-                <div style={{ marginBottom: 16 }}><BackButton /></div>
-
                 <div className="page-head">
                     <div>
                         <h1>Settings</h1>
